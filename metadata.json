@@ -1,0 +1,6 @@
+{
+  "name": "Stridewise",
+  "description": "Plain-language UK Autumn sneaker market decisions: what to make, what to charge, and which retailers to pitch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
