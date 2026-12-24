@@ -9,6 +9,10 @@ import type {
   SegmentId,
   SneakerCardItem,
 } from '../types/stridewise';
+import chunkySoleCreamImg from '../assets/images/chunky_sole_cream_1798133579740.jpg';
+import slateSuedeGumImg from '../assets/images/slate_suede_gum_1798133578957.jpg';
+import suedeGumCourtImg from '../assets/images/suede_gum_court_1798133578854.jpg';
+import whiteLeatherFlatImg from '../assets/images/white_leather_flat_1798133578931.jpg';
 
 export const MARKET_CONTEXT = {
   region: 'UK',
@@ -126,10 +130,10 @@ export const FILTER_LABELS: Record<FilterKey, string> = {
 };
 
 export const IMAGES = {
-  whiteLeatherFlat: '/src/assets/images/white_leather_flat_1798133578931.jpg',
-  suedeGumCourt: '/src/assets/images/suede_gum_court_1798133578854.jpg',
-  slateSuedeGum: '/src/assets/images/slate_suede_gum_1798133578957.jpg',
-  chunkySoleCream: '/src/assets/images/chunky_sole_cream_1798133579740.jpg',
+  whiteLeatherFlat: whiteLeatherFlatImg,
+  suedeGumCourt: suedeGumCourtImg,
+  slateSuedeGum: slateSuedeGumImg,
+  chunkySoleCream: chunkySoleCreamImg,
 } as const;
 
 export const SNEAKER_CARDS: SneakerCardItem[] = [
